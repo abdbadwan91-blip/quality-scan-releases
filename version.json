@@ -1,13 +1,13 @@
 {
   "app": "سكان الجودة FreshScan",
-  "versionName": "1.4",
-  "versionCode": 5,
+  "versionName": "1.5",
+  "versionCode": 6,
   "package": "com.abdt.qualityscan",
   "minSdk": 24,
   "targetSdk": 35,
-  "apk": "quality-scan-v1.4.apk",
-  "download_url": "https://github.com/abdbadwan91-blip/quality-scan-releases/releases/download/v1.4/quality-scan-v1.4.apk",
-  "sha256": "94bbf5791fe7c4c7bd76ace02de87b5a1e01eb8badd989dab645d4a907a80625",
-  "size": 58000,
+  "apk": "quality-scan-v1.5.apk",
+  "download_url": "https://github.com/abdbadwan91-blip/quality-scan-releases/releases/download/v1.5/quality-scan-v1.5.apk",
+  "sha256": "7094aa28762cba613f3680de8994d1dc50b86b673083860dad368d706c53fc38",
+  "size": 2835429,
   "released": "2026-12-23"
 }
