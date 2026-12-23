@@ -1,15 +1,15 @@
 {
   "app": "FreshScan AI",
   "slogan": "Check Before You Buy",
-  "versionName": "1.8",
-  "versionCode": 9,
+  "versionName": "1.9",
+  "versionCode": 10,
   "package": "com.abdt.qualityscan",
   "minSdk": 24,
   "targetSdk": 35,
-  "apk": "freshscan-ai-v1.8.apk",
-  "download_url": "https://github.com/abdbadwan91-blip/quality-scan-releases/releases/download/v1.8/freshscan-ai-v1.8.apk",
-  "sha256": "b90b122350aae30ee59d9207f08d4f6beba5c8b28a7cbc7fad9142118f2532c2",
-  "size": 2270181,
+  "apk": "freshscan-ai-v1.9.apk",
+  "download_url": "https://github.com/abdbadwan91-blip/quality-scan-releases/releases/download/v1.9/freshscan-ai-v1.9.apk",
+  "sha256": "b1f9693bfcabcebf8b8162dece5987e337e18fff7fe808b26e8148a54a1f8cc2",
+  "size": 2360293,
   "released": "2026-12-23",
-  "model": "Fruit20 head over MobileNetV2; Fruits-360 CC BY-SA 4.0, Mihai Oltean"
+  "model": "46 produce classes head over MobileNetV2; Fruits-360 CC BY-SA 4.0, Mihai Oltean"
 }
